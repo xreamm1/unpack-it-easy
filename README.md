@@ -27,7 +27,6 @@ Recover Python, C#, Java and archive sources, inspect native pseudocode, and kee
 
 ## See the recovered code
 
-[![UIE browsing real recovered Python from arkyxscript](assets/code-demo.gif)](assets/code-demo.gif)
 
 *Actual UIE interface, browsing Python previously recovered from `arkyxscript`. The demo shows code navigation, not a timed decompilation. Recovery of this sample is partial; the review notice remains visible.*
 
